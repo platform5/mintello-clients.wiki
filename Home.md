@@ -9,4 +9,4 @@ Installation
 1) Télécharger le fichier zip `mintello-revit-2017.zip`
 2) Décompresser et copier le **contenu** du dossier dans `%AppData%\Roaming\Autodesk\Revit\Addins\2017\`
  
- (`%AppData%` : dossier de l'utilisateur Windows)
+   - (`%AppData%` : dossier de l'utilisateur Windows)
