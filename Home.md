@@ -7,7 +7,7 @@ Téléchargement du plugin Revit 2017 (x64, Windows 7, 10) :
 
 Installation
 1) Télécharger le fichier d'installation `mintello-revit-install.exe`
-2) Contrôler si un blocage est actif et démarrer l'installateur.
+2) Contrôler qu'aucun blocage ne soit actif et démarrer l'installateur.
 
 Remarques :
 Il est possible d'effectuer une installation soit
