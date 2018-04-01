@@ -1,6 +1,6 @@
 Thank you in advance for your suggestions and questions.
 
-## Block : `#BL;blockName;`  
+## Block `#BL;blockName;`  
 
 Insert and modify block properties. With jocker `*`, import block `>`, purge a block `<`.
 
@@ -29,7 +29,7 @@ Insert and modify block properties. With jocker `*`, import block `>`, purge a b
 
 
 
-## Hatch : `#HA;layerFilter`
+## Hatch `#HA;layerFilter`
 Create hatch with surfacique objects in this layer.
 
 ### Options
@@ -44,12 +44,10 @@ Create hatch with surfacique objects in this layer.
 ***
 
 
-## `#LA`  Calque
-Création et modification des propriétés de calques (Layer).
+## Layer `#LA;layerName;`
+Create or modify layer proprities. With jocker `*`, new layer `>`, deleted layer `<`.
 
-- `Nom de calque`  le 1er paramètre est obligatoire (possibilité d'utiliser un joker avec * )
-   créer un nouveau calque :  `>NomCalque`
-   supprimer un calque  `<NomCalque`
+### Options
 - `Name`  Nouveau nom de calque (renommer le calque)
 - `LayerOn`  1 / 0 (activé/désactivé)
 - `Freeze`  1 / 0 (geler/dégeler)
