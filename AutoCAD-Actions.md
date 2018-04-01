@@ -1,12 +1,10 @@
 Thank you in advance for your suggestions and questions.
 
-## `#BL`  Block
+## `#BL;blockName`  Block
 
-Insert and modify block properties.
+Insert and modify block properties. With jocker `*`, import block `>`, purge a block `<`.
 
-- `Nom du bloc`  le 1er paramètre est obligatoire (possibilité d'utiliser un joker avec * )
-   importer un bloc `>NomCalque`
-   purger un bloc `<NomCalque`
+### Options
 - `Space` = *Nom de l'espace papier*/ Current / Paper / Model (défaut)
 - `XYZInsertionPoint` = 0,0,0
 - `?Rotation` = 0-360 (en fonction de l'unité du dessin)
