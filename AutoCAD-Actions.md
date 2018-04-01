@@ -1,7 +1,8 @@
-Merci d'avance pour vos suggestions et questions.
+Thank you in advance for your suggestions and questions.
 
 ## `#BL`  Bloc
-Insertion et modification des propriétés de blocs.
+
+Insert and modify block properties.
 
 - `Nom du bloc`  le 1er paramètre est obligatoire (possibilité d'utiliser un joker avec * )
    importer un bloc `>NomCalque`
