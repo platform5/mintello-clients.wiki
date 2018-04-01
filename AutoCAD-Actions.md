@@ -29,10 +29,9 @@ Insert and modify block properties. With jocker `*`, import block `>`, purge a b
 
 
 
-## `#HA`  Hachure
-Création des hachures à l'intérieur d'objets surfaciques
+## `#HA;layerFilter`  Hachure
+Create hatch with surfacique objects in this layer.
 
-- `Filtre calques`  recherche des objets surfaciques, le 1er paramètre est obligatoire
 - `TrueColor`  1-255 / R,V,B / ByLayer / ByBlock
 - `Layer`  Calque de destination de hachures 1
     Effacer et mettre à jour les hachures `<CalqueHach`  (défaut : calque courant)
