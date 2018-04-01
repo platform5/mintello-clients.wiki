@@ -1,6 +1,6 @@
 Thank you in advance for your suggestions and questions.
 
-## `#BL;blockName`  Block
+## Block : `#BL;blockName`  
 
 Insert and modify block properties. With jocker `*`, import block `>`, purge a block `<`.
 
