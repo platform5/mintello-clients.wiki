@@ -1,6 +1,6 @@
 Thank you in advance for your suggestions and questions.
 
-## `#BL`  Bloc
+## `#BL`  Block
 
 Insert and modify block properties.
 
