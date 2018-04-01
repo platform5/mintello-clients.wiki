@@ -129,40 +129,12 @@ Chargement de données externe et stockée dans une variable. (une variable peux
 ***
 
 
-## `#OBJ`  Traitement sur les objets
-Modifications sur les objets AutoCAD
+## `#OBJ;layerFilter;`  Traitement sur les objets
+Objects edition,  sur les objets AutoCAD
 
-- `Filtre Calque `  le 1er paramètre est obligatoire (possibilité d'utiliser un joker avec * )
+- ` d'utiliser un joker avec * )
 - `Filtre Objet`    le 2ème paramètre est obligatoire ( `<` pour effacer les objets, possibilité d'utiliser un joker avec * )
-  * AlignedDimension
-  * Arc
-  * ArcDimension
-  * Attribute
-  * BlockReference
-  * Circle
-  * DBPoint
-  * DBText
-  * DiametricDimension
-  * Ellipse
-  * Hatch
-  * Helix
-  * LineAngularDimension2
-  * Line
-  * MText
-  * Polyline3d
-  * Polyline2d
-  * Polyline
-  * RadialDimension
-  * Ray
-  * RotatedDimension
-  * Spline
-  * Xline
-  * Wipeout
-  * Solid3d
-  * SubDMesh
-  * Surface
-  * PlaneSurface
-  * Others (autres : objet divers non listé ci-dessus)
+   [DXF ENTITIES](https://help.autodesk.com/view/OARX/2018/ENU/?guid=GUID-7D07C886-FD1D-4A0C-A7AB-B4D21F18E484)
 
 - `Space` = *Nom de l'espace papier*/ Current / Paper / block / Model (défaut)
 - `TrueColor`  1-255 / R,V,B
