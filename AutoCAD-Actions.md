@@ -29,7 +29,7 @@ Insert and modify block properties. With jocker `*`, import block `>`, purge a b
 
 
 
-## `#HA;layerFilter`  Hachure
+## Hatch : `#HA;layerFilter`
 Create hatch with surfacique objects in this layer.
 
 ### Options
