@@ -79,17 +79,6 @@ Création et modification des paramètres des présentation AutoCAD.
 ***
 
 
-## `#STY`  Style de texte
-Modification des styles de texte
-
-- `Filtre Style`  le 1er paramètre est obligatoire (possibilité d'utiliser un joker avec * )
-- `Filtre Type`   Text / Cotation (le 2ème paramètre est obligatoire, possibilité d'utiliser un joker avec * )
-- `Fonts`  Nom de la police
-- `Height`  Hauteur
-
-
-***
-
 
 ## `#XREF`  Gestion des références externe
 Redéfinition des chemins des Xref (dwg, pdf, img)
