@@ -119,13 +119,11 @@ Chargement de données externe et stockée dans une variable. (une variable peux
 
 
 ## `#OBJ;layerFilter;`  Traitement sur les objets
-Objects edition,  sur les objets AutoCAD
+Objects edition with layer filter
 
-- ` d'utiliser un joker avec * )
-- `Filtre Objet`    le 2ème paramètre est obligatoire ( `<` pour effacer les objets, possibilité d'utiliser un joker avec * )
-   [DXF ENTITIES](https://help.autodesk.com/view/OARX/2018/ENU/?guid=GUID-7D07C886-FD1D-4A0C-A7AB-B4D21F18E484)
-
+### Options
 - `Space` = *Nom de l'espace papier*/ Current / Paper / block / Model (défaut)
+- `objectFilter`= Object filter [DXF ENTITIES](https://help.autodesk.com/view/OARX/2018/ENU/?guid=GUID-7D07C886-FD1D-4A0C-A7AB-B4D21F18E484) ( `<` pour effacer les objets)
 - `TrueColor`  1-255 / R,V,B
 - `Layer`  new layer (change layer)
 - `Linetype`  Line Type name
