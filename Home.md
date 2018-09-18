@@ -16,9 +16,7 @@ Il est possible d'effectuer une installation soit
 Sécurité :
 Après téléchargement, il est possible de devoir débloquer l'installateur.
 1) Sélectionner le fichier d'installation : bouton droite de la souris puis `Propriétés`
-2) Cocher Débloquer :
-
-![Débloquer](images/install-secu.png)
+2) Cocher Débloquer : ![Débloquer](images/install-secu.png)
 
 
 ### Actions Mintello
