@@ -1,7 +1,7 @@
 # Bienvenue sur la page de support Mintello
 [mintello.com](https://mintello.com)
 
-## Plugin AutoCAD 2017/2018/2019
+## Plugin AutoCAD
 Un outil puissante pour la gestion de projet et la synchronisation de données. Les outils d'automatisation avancé garantisse des heures gagnées.
 
 Installation (Windows 10 x64) : 
@@ -18,7 +18,7 @@ Il est possible d'effectuer une installation soit
 
 
 
-## Plugin Revit 2017/2018/2019
+## Plugin Revit
 
 Installation (Windows 10 x64)
 1) Télécharger le fichier d'installation [mintello-revit-install.exe](https://github.com/platform5/mintello-clients/raw/master/setup/mintello-revit-install.exe)
@@ -26,5 +26,5 @@ Installation (Windows 10 x64)
 
 Remarques :
 Il est possible d'effectuer une installation soit
-1) Utilisateur uniquement : `%AppData%\Roaming\Autodesk\Revit\Addins\2017\`  (2018/2019)
-2) Pour tous les utilisateurs : `C:\ProgramData\Autodesk\Revit\Addins\2017\` (2018/2019)
+1) Utilisateur uniquement : `%AppData%\Roaming\Autodesk\Revit\Addins\20XX\`
+2) Pour tous les utilisateurs : `C:\ProgramData\Autodesk\Revit\Addins\20XX\`
