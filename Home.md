@@ -1,4 +1,4 @@
-# Bienvenue sur la page de support des outils Mintello
+# Bienvenue sur la page de support Mintello
 [mintello.com](https://mintello.com)
 
 ## Plugin AutoCAD 2017/2018/2019
