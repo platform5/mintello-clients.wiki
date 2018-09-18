@@ -13,6 +13,14 @@ Il est possible d'effectuer une installation soit
 1) Utilisateur uniquement (conseillé) : `%AppData%\Roaming\Autodesk\ApplicationPlugins\` 
 2) Pour tous les utilisateurs : `C:\ProgramData\Autodesk\ApplicationPlugins\`
 
+Sécurité :
+Après téléchargement, il est possible de devoir débloquer l'installateur.
+1) Sélectionner le fichier d'installation : bouton droite de la souris puis `Propriétés`
+2) Cocher Débloquer :
+
+![Débloquer](images/install-secu.png)
+
+
 ### Actions Mintello
  [Voir la documentation des actions](https://github.com/platform5/mintello-clients/wiki/AutoCAD-Actions)
 
