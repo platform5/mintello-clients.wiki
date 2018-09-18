@@ -5,4 +5,4 @@
 3. Sauver le fichier texte (pgp) puis relancer AutoCAD
 
 
-![Raccourcis AutoCAD](wiki/images/raccourcis.png)
+![Raccourcis AutoCAD](images/raccourcis.png)
