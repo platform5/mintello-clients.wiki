@@ -39,3 +39,10 @@ Remarques :
 Il est possible d'effectuer une installation soit
 1) Utilisateur uniquement : `%AppData%\Roaming\Autodesk\Revit\Addins\20XX\`
 2) Pour tous les utilisateurs : `C:\ProgramData\Autodesk\Revit\Addins\20XX\`
+
+Sécurité :
+Après téléchargement, il est possible de devoir débloquer l'installateur.
+1) Sélectionner le fichier d'installation : bouton droite de la souris puis `Propriétés`
+2) Cocher Débloquer : 
+
+![Débloquer](images/install-secu.png)
