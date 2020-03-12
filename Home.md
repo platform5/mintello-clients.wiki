@@ -1,6 +1,9 @@
 # Bienvenue sur la page de support Mintello
 [mintello.com](https://mintello.com)
 
+1. Plugin [AutoCAD](https://github.com/platform5/mintello-clients/wiki#plugin-autocad)
+2. Plugin [Revit](https://github.com/platform5/mintello-clients/wiki#plugin-revit)
+
 ## Plugin AutoCAD
 Un outil puissante pour la gestion de projet et la synchronisation de données. Les outils d'automatisation avancé garantisse des heures gagnées.
 
