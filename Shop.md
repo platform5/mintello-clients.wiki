@@ -3,6 +3,30 @@
 ## Personnalisations des modèles
 
 
+### Adresse d'expédition (voir dans les réglages du Shop)
+
+| Clé          |  Exemple| 
+| --------        | -------- | 
+| Nom de l'entreprise | `#{settings:companyName}` | 
+| Rue | `#{settings:companyAddress.street}` | 
+| NPA | `#{settings:companyAddress.zip}` | 
+| Ville | `#{settings:settings:companyAddress.city}` | 
+| Pays | `#{settings:companyAddress.country}` | 
+
+
+### Adresse du récepteur de la commande
+
+| Clé          |  Exemple| 
+| --------        | -------- | 
+| Nom de l'entreprise | `#{customer:fullName}` | 
+| Nom du contact | `#{customerContact:fullName}` | 
+| Rue | `#{order:billingAddress.street}` | 
+| NPA | `#{order:billingAddress.zip}` | 
+| Ville | `#{order:billingAddress.city}` | 
+| Pays | `#{order:billingAddress.country}` | 
+
+
+***
 
 ### Variable des commandes
 
@@ -26,3 +50,25 @@
 | Type du coupon | `#{order:couponType}` | 
 | Valeur du coupon | `#{order:couponValue}` | 
 | Métadonnées | `#{order:metadata:nº commande client}` | 
+
+
+***
+
+### Ligne des produits (uniquement)
+
+| Clé          |  Exemple| 
+| --------        | -------- | 
+| Nom du produit | `#{product:name}` | 
+| Description | `#{product:description}` | 
+| Position | `#{product:position}` | 
+| Type du produit | `#{product:productType}` | 
+| Quantité | `#{product:quantity}` | 
+| Quatité dans la livraison | `#{product:quantityInDelivery}` | 
+| Prix manuel | `#{product:manualPrice}` | 
+| Prix HT | `#{product:fullPrice}` | 
+| Prix TTC | `#{product:fullPriceTTC}` | 
+| Prix payé HT | `#{product:paidPrice}` | 
+| Prix payé TTC | `#{product:paidPriceTTC}` | 
+| Prix du produit et options | `#{product:productAndOptionsPaidPrice}` | 
+| Prix du produit et options TTC | `#{product:productAndOptionsPaidPriceTTC}` | 
+| Statut du payement | `#{product:paymentStatus}` | 
