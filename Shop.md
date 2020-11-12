@@ -40,7 +40,7 @@
 | Facturé le | `#{order:invoicedAt:date:DD/MM/YYYY}` | 
 | Ignorer les taxes | `#{order:ignoreTaxes}` | 
 | Mode de paiement | `#{order:paymentMethod}` | 
-| N° commande | `#{order:orderNb}` | 
+| N° offre/ARC/commande | `#{order:orderNb}` | 
 | Offre du | `#{order:quotedAt:date:DD/MM/YYYY}` | 
 | Statut | `#{order:status}` | 
 | Type de livraison | `#{order:deliveryType}` | 
