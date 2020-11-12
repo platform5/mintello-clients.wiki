@@ -72,3 +72,5 @@
 | Prix du produit et options | `#{product:productAndOptionsPaidPrice}` | 
 | Prix du produit et options TTC | `#{product:productAndOptionsPaidPriceTTC}` | 
 | Statut du payement | `#{product:paymentStatus}` | 
+| SKU | `#{product:sku}` | 
+
