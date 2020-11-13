@@ -14,7 +14,7 @@
 | Pays | `#{settings:companyAddress.country}` | 
 
 
-### Adresse du récepteur de la commande
+### Adresse du récepteur de la commande (facturation)
 
 | Clé          |  Exemple| 
 | --------        | -------- | 
@@ -24,7 +24,18 @@
 | NPA | `#{order:billingAddress.zip}` | 
 | Ville | `#{order:billingAddress.city}` | 
 | Pays | `#{order:billingAddress.country}` | 
+### Adresse du récepteur de la commande
 
+
+### Adresse du récepteur de la commande (livraison)
+| Clé          |  Exemple| 
+| --------        | -------- | 
+| Nom de l'entreprise | `#{customer:fullName}` | 
+| Nom du contact | `#{customerContact:fullName}` | 
+| Rue | `#{order:deliveryAddress.street}` | 
+| NPA | `#{order:deliveryAddress.zip}` | 
+| Ville | `#{order:deliveryAddress.city}` | 
+| Pays | `#{order:deliveryAddress.country}` | 
 
 ***
 
