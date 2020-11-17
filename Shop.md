@@ -45,7 +45,6 @@
 | Annulé le | `#{order:canceledAt:date:DD/MM/YYYY}` | 
 | Comandé le | `#{order:orderedAt:date:DD/MM/YYYY}` | 
 | Date des conditions acceptées | `#{order:acceptedTermsDate:date:DD/MM/YYYY}` | 
-
 | Date de livraison estimée (ARC) | `#{order:estimatedDeliveryDate:date:DD/MM/YYYY}` | 
 | Devise | `#{order:currency}` | 
 | Facturé | `#{order:invoiced}` | 
