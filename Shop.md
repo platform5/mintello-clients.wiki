@@ -61,7 +61,11 @@
 | Type du coupon | `#{order:couponType}` | 
 | Valeur du coupon | `#{order:couponValue}` | 
 | Métadonnées | `#{order:metadata:nº commande client}` | 
-
+| Réf client | `#{order:metadata:Customer request reference}` | 
+| Garantie| `#{order:metadata:Warranty}` | 
+| Condition de payement| `#{order:metadata:Payment condition}` | 
+| Validité offre| `#{order:metadata:Offer validity period}` | 
+| Remarque offre| `#{order:metadata:OfferNote}` | 
 
 ***
 
