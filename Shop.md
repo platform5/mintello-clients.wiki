@@ -24,6 +24,7 @@
 | NPA | `#{order:billingAddress.zip}` | 
 | Ville | `#{order:billingAddress.city}` | 
 | Pays | `#{order:billingAddress.country}` | 
+| TVA| `#{customerContact:metadata.européen}` | 
 
 
 ### Adresse du récepteur de la commande (livraison)
