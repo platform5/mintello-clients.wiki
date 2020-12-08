@@ -65,7 +65,7 @@
 | Garantie| `#{order:metadata:Warranty}` | 
 | Condition de payement| `#{order:metadata:Payment condition}` | 
 | Validité offre| `#{order:metadata:Offer validity period}` | 
-| Remarque offre| `#{order:metadata:OfferNote}` | 
+| Remarque offre| `#{order:metadata:Note offer}` | 
 
 ***
 
