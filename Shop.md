@@ -1,7 +1,6 @@
+# Personnalisations des modèles
 
-
-## Personnalisations des modèles
-
+## Commande (offre, ARC, facture) / Order
 
 ### Adresse d'expédition (voir dans les réglages du Shop)
 
@@ -89,4 +88,28 @@
 | Prix du produit et options TTC | `#{product:productAndOptionsPaidPriceTTC}` | 
 | Statut du payement | `#{product:paymentStatus}` | 
 | SKU | `#{product:sku}` | 
+
+
+## Bulletin livraison / Delivery
+
+
+
+## Commande fournisseur / Supply Order
+
+### Adresse fournisseur
+
+| Clé          |  Exemple| 
+| --------        | -------- | 
+| Nom entreprise | `**#{supplyOrder:supplier.companyName}**` | 
+| Nom du contact | `!{supplyOrder:supplierContact.fullName}` |
+| Rue du fourn. | `!{supplyOrder:supplierAddress.street}` |
+| NPA du fourn. |  `#{supplyOrder:supplierAddress.zip}` |
+| Ville du fourn. | #{supplyOrder:supplierAddress.city} |
+| Pays du fourn. | !{supplyOrder:supplierAddress.country} |
+
+### Ligne de produits principale
+
+| Clé          |  Exemple| 
+| --------        | -------- | 
+| Nom du produit | `#{productItem:product.name}` | 
 
