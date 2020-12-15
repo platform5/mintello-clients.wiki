@@ -23,7 +23,8 @@
 | NPA | `#{order:billingAddress.zip}` | 
 | Ville | `#{order:billingAddress.city}` | 
 | Pays | `#{order:billingAddress.country}` | 
-| TVA| `#{customerContact:metadata.européen}` | 
+| TVA| `#{customerContact:metadata:Ide européen}` | 
+| Conditions règlement | #{customerContact:metadata:Conditions règlement} |
 
 
 ### Adresse du récepteur de la commande (livraison)
@@ -92,6 +93,20 @@
 
 ## Bulletin livraison / Delivery
 
+| Clé          |  Exemple| 
+| --------     | -------- | 
+| Rue de livraison | !{order:deliveryAddress.street} |
+| NPA livraison | #{order:deliveryAddress.zip} |
+| Ville livraison | #{order:deliveryAddress.city} |
+| Pays de livraison | !{order:deliveryAddress.country} |
+| N° de livraison | !{delivery:deliveryNb} |
+| Date de livraison | !{delivery:deliveryDate:date:DD.MM.YYYY} |
+| Largeur | #{delivery:width} |
+| Longeur | #{delivery:length} |
+| Hauteur | #{delivery:height} |
+| Poids | #{delivery:weight} |
+| Package | !{delivery:packaging} |
+| Instructions | !{delivery:deliveryInstructions} |
 
 
 ## Commande fournisseur / Supply Order
