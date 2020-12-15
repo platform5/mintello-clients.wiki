@@ -23,8 +23,8 @@
 | NPA | `#{order:billingAddress.zip}` | 
 | Ville | `#{order:billingAddress.city}` | 
 | Pays | `#{order:billingAddress.country}` | 
-| TVA| `#{customerContact:metadata:Ide européen}` | 
-| Conditions règlement | `#{customerContact:metadata:Conditions règlement}` |
+| TVA| `#{customer:metadata:Ide européen}` | 
+| Conditions règlement | `#{customer:metadata:Conditions règlement}` |
 
 
 ### Adresse du récepteur de la commande (livraison)
