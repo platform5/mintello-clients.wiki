@@ -24,7 +24,7 @@
 | Ville | `#{order:billingAddress.city}` | 
 | Pays | `#{order:billingAddress.country}` | 
 | TVA| `#{customerContact:metadata:Ide européen}` | 
-| Conditions règlement | #{customerContact:metadata:Conditions règlement} |
+| Conditions règlement | `#{customerContact:metadata:Conditions règlement}` |
 
 
 ### Adresse du récepteur de la commande (livraison)
@@ -95,18 +95,18 @@
 
 | Clé          |  Exemple| 
 | --------     | -------- | 
-| Rue de livraison | !{order:deliveryAddress.street} |
-| NPA livraison | #{order:deliveryAddress.zip} |
-| Ville livraison | #{order:deliveryAddress.city} |
-| Pays de livraison | !{order:deliveryAddress.country} |
-| N° de livraison | !{delivery:deliveryNb} |
-| Date de livraison | !{delivery:deliveryDate:date:DD.MM.YYYY} |
-| Largeur | #{delivery:width} |
-| Longeur | #{delivery:length} |
-| Hauteur | #{delivery:height} |
-| Poids | #{delivery:weight} |
-| Package | !{delivery:packaging} |
-| Instructions | !{delivery:deliveryInstructions} |
+| Rue de livraison | `!{order:deliveryAddress.street}` |
+| NPA livraison | `#{order:deliveryAddress.zip}` |
+| Ville livraison | `#{order:deliveryAddress.city}` |
+| Pays de livraison | `!{order:deliveryAddress.country}` |
+| N° de livraison | `!{delivery:deliveryNb}` |
+| Date de livraison | `!{delivery:deliveryDate:date:DD.MM.YYYY}` |
+| Largeur | `#{delivery:width}` |
+| Longeur | `#{delivery:length}` |
+| Hauteur | `#{delivery:height}` |
+| Poids | `#{delivery:weight}` |
+| Package | `!{delivery:packaging}` |
+| Instructions | `!{delivery:deliveryInstructions}` |
 
 
 ## Commande fournisseur / Supply Order
@@ -119,8 +119,8 @@
 | Nom du contact | `!{supplyOrder:supplierContact.fullName}` |
 | Rue du fourn. | `!{supplyOrder:supplierAddress.street}` |
 | NPA du fourn. |  `#{supplyOrder:supplierAddress.zip}` |
-| Ville du fourn. | #{supplyOrder:supplierAddress.city} |
-| Pays du fourn. | !{supplyOrder:supplierAddress.country} |
+| Ville du fourn. | `#{supplyOrder:supplierAddress.city}` |
+| Pays du fourn. | `!{supplyOrder:supplierAddress.country}` |
 
 ### Ligne de produits principale
 
