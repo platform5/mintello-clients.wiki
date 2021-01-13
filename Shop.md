@@ -91,6 +91,24 @@
 | SKU | `#{product:sku}` | 
 
 
+### Ligne des nomenclatures principales (uniquement)
+
+| Clé          |  Exemple| 
+| --------        | -------- | 
+|Nom productPart:name |
+|Description | productPart:description |
+|Description courte | productPart:shortDescription |
+|sku | productPart:sku |
+|upc | productPart:upc |
+|Type | productPart:type |
+|Est un packet | productPart:isPackage |
+|Quantité du packet | productPart:packageQuantity |
+|Unité | productPart:unit |
+|Group ID | productPart:groupId |
+|Metadata  avec clé | productPart:metadata:Puissance |
+|Quantité | productPart:quantity |
+
+
 ## Bulletin livraison / Delivery
 
 | Clé          |  Exemple| 
