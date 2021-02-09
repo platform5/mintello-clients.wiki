@@ -75,7 +75,7 @@
 | Clé          |  Exemple| 
 | --------        | -------- | 
 | Nom du produit | `#{product:name}` | 
-| Description | `#{product:description}` | 
+| Brève Description | `#{product:shortDescription}` | 
 | Position | `#{product:position}` | 
 | Type du produit | `#{product:productType}` | 
 | Quantité | `#{product:quantity}` | 
