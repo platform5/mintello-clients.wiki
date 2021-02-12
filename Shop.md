@@ -61,6 +61,9 @@
 | Montant du coupon | `#{order:couponAmount}` | 
 | Type du coupon | `#{order:couponType}` | 
 | Valeur du coupon | `#{order:couponValue}` | 
+| Nomenclature validée | `!{order:allPartsValidated:eq:true:Les pièces sont validées}` | 
+| Nomenclature ne sont pas validée | `!{order:allPartsValidated:eq:false:Les pièces ne sont pas validées}` | 
+| Pas de nomenclature | `!{order:allPartsValidated:eq:undefined:Pas d'infos}` | 
 | Métadonnées | `#{order:metadata:nº commande client}` | 
 | Réf client | `#{order:metadata:Customer request reference}` | 
 | Garantie| `#{order:metadata:Warranty}` | 
