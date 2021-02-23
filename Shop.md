@@ -78,7 +78,9 @@
 | Clé          |  Exemple| 
 | --------        | -------- | 
 | Nom du produit | `#{product:name}` | 
+| Description (fiche produit) | `#{product:description}` | 
 | Brève Description | `#{product:shortDescription}` | 
+| Description (fiche commande) | `!{orderedProduct:description}` | 
 | Position | `#{product:position}` | 
 | Type du produit | `#{product:productType}` | 
 | Quantité | `#{product:quantity}` | 
@@ -92,6 +94,10 @@
 | Prix du produit et options TTC | `#{product:productAndOptionsPaidPriceTTC}` | 
 | Statut du payement | `#{product:paymentStatus}` | 
 | SKU | `#{product:sku}` | 
+
+
+
+!{orderedProduct:description}
 
 
 ### Ligne des nomenclatures principales (uniquement)
