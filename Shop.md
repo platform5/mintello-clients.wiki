@@ -70,6 +70,7 @@
 | Condition de payement| `#{order:metadata:Payment condition}` | 
 | Validité offre| `#{order:metadata:Offer validity period}` | 
 | Remarque offre| `#{order:metadata:Note offer}` | 
+| Crédit digital restant | `!{order:digitalCreditLeft:round:2} ` | 
 
 ***
 
