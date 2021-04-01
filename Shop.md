@@ -155,4 +155,5 @@
 | Clé          |  Exemple| 
 | --------        | -------- | 
 | Nom du produit | `#{productItem:product.name}` | 
-|Nombre par livraison | `#{productItem:nbPerDeliveryText}` |
+| Nombre par livraison | `#{productItem:nbPerDeliveryText}` |
+| Unité             | `#{productItem: unit}` |
