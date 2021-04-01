@@ -156,4 +156,5 @@
 | --------        | -------- | 
 | Nom du produit | `#{productItem:product.name}` | 
 | Nombre par livraison | `#{productItem:nbPerDeliveryText}` |
-| Unité             | `#{productItem: unit}` |
+| Unité             | `#{productItem:product.unit}` |
+| Metadata Taille   | `!{product:metadata:Size}` |
