@@ -135,6 +135,15 @@
 | Poids | `#{delivery:weight}` |
 | Package | `!{delivery:packaging}` |
 | Instructions | `!{delivery:deliveryInstructions}` |
+| Les date de péremption (DLC) | `#{productItem:expiryDates:join:,}` |
+| La date la plus proche (DLC) | `#{productItem:expiryDate}` |
+| Fournisseurs | `#{productItem:suppliers:join:,}` |
+| N des lots | `#{productItem:lotNumbers:join:,}` |
+| N de série | `#{productItem:serialIds:join:,}` |
+
+
+
+
 
 
 ## Commande fournisseur / Supply Order
