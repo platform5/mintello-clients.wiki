@@ -95,7 +95,14 @@
 | Prix du produit et options TTC | `#{product:productAndOptionsPaidPriceTTC}` | 
 | Statut du payement | `#{product:paymentStatus}` | 
 | SKU | `#{product:sku}` | 
-
+| Prix au poids | `!{orderedProduct:pricePerGram}.- /g`|
+| Prix au poids | `!{orderedProduct:pricePer100Gram}.- les 100g`|
+| Prix au poids | `!{orderedProduct:pricePerKg}.- le kg`|
+| Prix au poids TTC | `!{orderedProduct:pricePerGramTTC}.- /g`|
+| Prix au poids TTC | `!{orderedProduct:pricePer100GramTTC}.- les 100g`|
+| Prix au poids TTC | `!{orderedProduct:pricePerKgTTC}.- le kg`|
+| Poids | `!{orderedProduct:weightInGram}g`|
+| Poids | `!{orderedProduct:weightInKg}kg`|
 
 
 !{orderedProduct:description}
@@ -140,6 +147,9 @@
 | Fournisseurs | `#{productItem:suppliers:join:,}` |
 | N des lots | `#{productItem:lotNumbers:join:,}` |
 | N de série | `#{productItem:serialIds:join:,}` |
+| Poids | `!{productItem:weights:join:, }` |
+| Poids par pièce | `!{productItem:averageWeight}` |
+| Poids total | `!{productItem:totalWeight}` |
 
 
 
@@ -166,4 +176,9 @@
 | Nom du produit | `#{productItem:product.name}` | 
 | Nombre par livraison | `#{productItem:nbPerDeliveryText}` |
 | Unité             | `#{productItem:product.unit}` |
+| UPC | `!{productItem:product.upc}`|
+| Taille | `!{product:metadata:Size}`|
+| Poids | `!{product:refWeight}!{product:refWeightUnit}`|
+| Nb/livraison | `#{productItem:nbPerDeliveryText}`|
 | Metadata Taille   | `!{product:metadata:Size}` |
+
