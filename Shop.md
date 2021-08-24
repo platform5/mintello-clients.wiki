@@ -36,6 +36,7 @@
 | NPA | `#{order:deliveryAddress.zip}` | 
 | Ville | `#{order:deliveryAddress.city}` | 
 | Pays | `#{order:deliveryAddress.country}` | 
+| Description de livraison | `!{order:deliveryAddress.description}` |
 
 ***
 
